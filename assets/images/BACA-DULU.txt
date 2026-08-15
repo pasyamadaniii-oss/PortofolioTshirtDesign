@@ -1,0 +1,24 @@
+CARA GANTI FOTO
+================
+
+Taruh semua foto desain kaos kamu DI FOLDER INI (assets/images/),
+pakai nama file persis seperti berikut (boleh .jpg, .jpeg, .png, atau .webp):
+
+  batch-001.jpg   -> kartu "STATIC NOISE"
+  batch-002.jpg   -> kartu "FAULT LINE"
+  batch-003.jpg   -> kartu "SIGNAL LOST"
+  batch-004.jpg   -> kartu "BARCODE VOID"
+  batch-005.jpg   -> kartu "HAZARD DELTA"
+  batch-006.jpg   -> kartu "CROSSCUT"
+
+Nggak perlu edit HTML sama sekali. Selama nama file cocok, foto akan
+otomatis muncul menggantikan ikon garis (SVG) yang sekarang jadi placeholder.
+Kalau nama beda, foto nggak akan muncul dan ikon placeholder tetap tampil.
+
+Mau nambah kartu karya baru (lebih dari 6)?
+Buka index.html, cari blok <div class="card"> di dalam <section id="karya">,
+copy salah satu blok, ganti data-name, src, alt, dan teks di dalamnya,
+lalu taruh foto baru dengan nama yang sama di folder ini.
+
+Ganti nama desain (misal ganti nama "STATIC NOISE" jadi nama lain)?
+Buka index.html, cari teks nama itu di bagian <div class="name">, edit di situ.
